@@ -1,0 +1,6 @@
+
+[mcp_servers.laravel-boost]
+command = 'C:\Users\lenovo\.config\herd-lite\bin\php.exe'
+args = ["artisan", "boost:mcp"]
+cwd = 'C:\Projects\absensi-digital-dinkes'
+enabled = true
